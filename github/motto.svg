@@ -1,42 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 120" width="900" height="120" role="img" aria-label="Anything you can imagine can be built.">
-  <title>Anything you can imagine can be built.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 140" width="900" height="140" role="img" aria-label="Everything you can imagine can be built">
+  <title>Everything you can imagine can be built</title>
+  <!--
+    Story, one 8 s endless loop (starts and ends on the same black frame):
+    1. Black. "Everything you can imagine" flickers in torn and colour-split: an idea, not yet real.
+    2. The tearing calms down beat by beat until the words stand clean.
+    3. The turn: "can be built" lands solid, and the violet line draws under it (the accent appears only here).
+    4. Hold, quiet, about 3.5 s, only the scanlines drift.
+    5. One hard glitch tears it all, the line wipes away, fade to black, black hold, loop.
+    Only transform and opacity animate (cheap, 60 fps); glitch layers use steps(1) for hard frames.
+  -->
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#050507"/><stop offset="1" stop-color="#14091f"/>
     </linearGradient>
-    <clipPath id="b1"><rect x="0" y="50" width="900" height="9"/></clipPath>
-    <clipPath id="b2"><rect x="0" y="66" width="900" height="6"/></clipPath>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".04"/></pattern>
-    <style>.t{font:500 30px 'Consolas','Courier New',monospace;letter-spacing:3px}</style>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".045"/></pattern>
+    <clipPath id="b1"><rect x="0" y="58" width="900" height="9"/></clipPath>
+    <clipPath id="b2"><rect x="0" y="74" width="900" height="6"/></clipPath>
+    <style>
+      .t{font:italic 700 36px Georgia,'Times New Roman',serif;letter-spacing:.5px}
+      .w{fill:#f4efff}.c{fill:#00e5ff;opacity:.75}.m{fill:#ff2bd6;opacity:.75}.v{fill:#b86bff}
+
+      .scan{animation:scan .4s linear infinite}
+      @keyframes scan{from{transform:translateY(0)}to{transform:translateY(-4px)}}
+
+      .f1{animation:f1 8s ease-in-out infinite}
+      @keyframes f1{0%{opacity:0}6%{opacity:1}82%{opacity:1}90%,100%{opacity:0}}
+      .f2{animation:f2 8s cubic-bezier(.2,.8,.2,1) infinite}
+      @keyframes f2{0%,30%{opacity:0;transform:translateX(-10px)}36%,82%{opacity:1;transform:translateX(0)}90%,100%{opacity:0;transform:translateX(0)}}
+
+      .flick{animation:flick 8s steps(1,end) infinite}
+      @keyframes flick{0%{opacity:.25}2%{opacity:1}4%{opacity:.45}7%{opacity:1}10%{opacity:.7}13%,83%{opacity:1}84%{opacity:.4}86%{opacity:1}87%{opacity:.3}88%,100%{opacity:1}}
+
+      .jc{animation:jc 8s steps(1,end) infinite}
+      @keyframes jc{0%{transform:translate(-12px,1px)}3%{transform:translate(9px,-1px)}6%{transform:translate(-7px,0)}9%{transform:translate(5px,1px)}12%{transform:translate(-4px,0)}15%{transform:translate(3px,0)}18%{transform:translate(-2px,0)}21%{transform:translate(1px,0)}24%,80%{transform:translate(0,0)}81.5%{transform:translate(-6px,0)}83%{transform:translate(10px,-1px)}84.5%{transform:translate(-14px,1px)}86%{transform:translate(18px,0)}87.5%,100%{transform:translate(-12px,1px)}}
+      .jm{animation:jm 8s steps(1,end) infinite}
+      @keyframes jm{0%{transform:translate(12px,-1px)}3%{transform:translate(-10px,1px)}6%{transform:translate(8px,0)}9%{transform:translate(-5px,-1px)}12%{transform:translate(4px,0)}15%{transform:translate(-3px,0)}18%{transform:translate(2px,0)}21%{transform:translate(-1px,0)}24%,80%{transform:translate(0,0)}81.5%{transform:translate(7px,0)}83%{transform:translate(-11px,1px)}84.5%{transform:translate(15px,-1px)}86%{transform:translate(-19px,0)}87.5%,100%{transform:translate(12px,-1px)}}
+      .t1{animation:t1 8s steps(1,end) infinite}
+      @keyframes t1{0%{transform:translateX(-34px)}4%{transform:translateX(22px)}8%{transform:translateX(-14px)}12%{transform:translateX(8px)}16%,60%{transform:translateX(0)}61%{transform:translateX(9px)}61.8%,80%{transform:translateX(0)}82%{transform:translateX(30px)}84%{transform:translateX(-40px)}86%{transform:translateX(26px)}88%,100%{transform:translateX(-34px)}}
+      .t2{animation:t2 8s steps(1,end) infinite}
+      @keyframes t2{0%{transform:translateX(28px)}5%{transform:translateX(-20px)}10%{transform:translateX(12px)}14%,80%{transform:translateX(0)}83%{transform:translateX(-32px)}85%{transform:translateX(38px)}87%{transform:translateX(-24px)}88.5%,100%{transform:translateX(28px)}}
+
+      .ul{stroke-dasharray:1 1;animation:ul 8s cubic-bezier(.65,0,.35,1) infinite}
+      @keyframes ul{0%,36%{stroke-dashoffset:1}44%,80%{stroke-dashoffset:0}87%,100%{stroke-dashoffset:-1}}
+    </style>
   </defs>
-  <rect width="900" height="120" rx="6" fill="url(#bg)"/>
-  <rect width="900" height="120" rx="6" fill="url(#scan)"/>
 
-  <text class="t" x="450" y="72" text-anchor="middle" fill="#00e5ff" opacity=".7">anything you can imagine can be built
-    <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" calcMode="discrete"
-      keyTimes="0;.62;.64;.66;.68;.88;.90;.92;1" values="-2 0;-2 0;-10 1;4 -1;-2 0;-2 0;8 0;-5 1;-2 0"/>
-  </text>
-  <text class="t" x="450" y="72" text-anchor="middle" fill="#ff2bd6" opacity=".7">anything you can imagine can be built
-    <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" calcMode="discrete"
-      keyTimes="0;.62;.64;.66;.68;.88;.90;.92;1" values="2 0;2 0;11 -1;-5 1;2 0;2 0;-9 0;6 -1;2 0"/>
-  </text>
-  <text class="t" x="450" y="72" text-anchor="middle" fill="#f2ecff">anything you can imagine can be built</text>
+  <rect width="900" height="140" rx="6" fill="url(#bg)"/>
+  <rect class="scan" y="0" width="900" height="148" fill="url(#scan)"/>
 
-  <g clip-path="url(#b1)">
-    <text class="t" x="450" y="72" text-anchor="middle" fill="#f2ecff">anything you can imagine can be built
-      <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" calcMode="discrete"
-        keyTimes="0;.63;.65;.67;.89;.91;1" values="0 0;0 0;-30 0;16 0;0 0;34 0;0 0"/>
-    </text>
-  </g>
-  <g clip-path="url(#b2)">
-    <text class="t" x="450" y="72" text-anchor="middle" fill="#b86bff">anything you can imagine can be built
-      <animateTransform attributeName="transform" type="translate" dur="6s" repeatCount="indefinite" calcMode="discrete"
-        keyTimes="0;.64;.66;.68;.90;.92;1" values="0 0;0 0;24 0;-20 0;0 0;-32 0;0 0"/>
-    </text>
+  <g class="f1">
+    <text class="t c jc" x="588" y="82" text-anchor="end">Everything you can imagine</text>
+    <text class="t m jm" x="588" y="82" text-anchor="end">Everything you can imagine</text>
+    <text class="t w flick" x="588" y="82" text-anchor="end">Everything you can imagine</text>
+    <g clip-path="url(#b1)"><text class="t w t1" x="588" y="82" text-anchor="end">Everything you can imagine</text></g>
+    <g clip-path="url(#b2)"><text class="t v t2" x="588" y="82" text-anchor="end">Everything you can imagine</text></g>
   </g>
 
-  <rect x="0" y="0" width="900" height="3" fill="#b86bff" opacity="0">
-    <animate attributeName="y" dur="6s" repeatCount="indefinite" values="0;120" />
-    <animate attributeName="opacity" dur="6s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.62;.70;1" values="0;.35;0;0"/>
-  </rect>
+  <g class="f2">
+    <text class="t c jc" x="636" y="82">can be built</text>
+    <text class="t m jm" x="636" y="82">can be built</text>
+    <text class="t w" x="636" y="82">can be built</text>
+    <g clip-path="url(#b1)"><text class="t w t1" x="636" y="82">can be built</text></g>
+    <g clip-path="url(#b2)"><text class="t v t2" x="636" y="82">can be built</text></g>
+  </g>
+  <path class="ul" d="M 762 96 H 858" pathLength="1" stroke="#b86bff" stroke-width="3" stroke-linecap="butt" fill="none"/>
 </svg>
