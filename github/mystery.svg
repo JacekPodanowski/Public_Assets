@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 48" width="900" height="48" role="img" aria-label="glitch art show">
+  <title>?</title>
+  <defs><style>.z{font:400 17px Consolas,'Courier New',monospace;fill:#7d6f9c;letter-spacing:2px}
+  .w{font:italic 700 20px Georgia,'Times New Roman',serif;letter-spacing:3px}</style></defs>
+  <g><animate attributeName="opacity" values="1;1;0;0;1;1;0;0;1;1;0;0;1;1" keyTimes="0.000;0.070;0.100;0.240;0.270;0.400;0.430;0.570;0.600;0.730;0.760;0.900;0.930;1.000" dur="12s" repeatCount="indefinite"/>
+    <text class="z" x="450" y="31" text-anchor="middle" opacity=".55">░▒▓▒░ ▓░▒ ░▓▒▓░ ▒░▓<animate attributeName="opacity" values="0;.6;0" dur="0.90s" begin="-0.0s" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/></text>
+  <text class="z" x="450" y="31" text-anchor="middle" opacity=".55">▒▓░ ▒░▓▒ ▓▒░▒ ░▓▒░▓<animate attributeName="opacity" values="0;.6;0" dur="1.27s" begin="-0.3s" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/></text>
+  <text class="z" x="450" y="31" text-anchor="middle" opacity=".55">▓░▒▓ ░▒▓░▒ ▒▓ ░▒▓▒░<animate attributeName="opacity" values="0;.6;0" dur="1.64s" begin="-0.6s" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/></text>
+  </g>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.000;0.070;0.100;0.240;0.270;1.000" dur="12s" repeatCount="indefinite"/>
+    <text class="w" x="450" y="31" text-anchor="middle" fill="#00e5ff" opacity=".6">do not open<animateTransform attributeName="transform" type="translate" values="-2 0;-5 0;-1 0;-3 0;-2 0" dur="1.4s" begin="-0s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/></text>
+    <text class="w" x="450" y="31" text-anchor="middle" fill="#ff2bd6" opacity=".6">do not open<animateTransform attributeName="transform" type="translate" values="2 0;4 0;1 0;6 0;2 0" dur="1.7s" begin="-0s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/></text>
+    <text class="w" x="450" y="31" text-anchor="middle" fill="#f4efff">do not open</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.000;0.400;0.430;0.570;0.600;1.000" dur="12s" repeatCount="indefinite"/>
+    <text class="w" x="450" y="31" text-anchor="middle" fill="#00e5ff" opacity=".6">something is inside<animateTransform attributeName="transform" type="translate" values="-2 0;-5 0;-1 0;-3 0;-2 0" dur="1.4s" begin="-0s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/></text>
+    <text class="w" x="450" y="31" text-anchor="middle" fill="#ff2bd6" opacity=".6">something is inside<animateTransform attributeName="transform" type="translate" values="2 0;4 0;1 0;6 0;2 0" dur="1.7s" begin="-0s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/></text>
+    <text class="w" x="450" y="31" text-anchor="middle" fill="#f4efff">something is inside</text>
+  </g>
+  <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.000;0.730;0.760;0.900;0.930;1.000" dur="12s" repeatCount="indefinite"/>
+    <text class="w" x="450" y="31" text-anchor="middle" fill="#00e5ff" opacity=".6">glitch art show<animateTransform attributeName="transform" type="translate" values="-2 0;-5 0;-1 0;-3 0;-2 0" dur="1.4s" begin="-0s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/></text>
+    <text class="w" x="450" y="31" text-anchor="middle" fill="#ff2bd6" opacity=".6">glitch art show<animateTransform attributeName="transform" type="translate" values="2 0;4 0;1 0;6 0;2 0" dur="1.7s" begin="-0s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/></text>
+    <text class="w" x="450" y="31" text-anchor="middle" fill="#f4efff">glitch art show</text>
+  </g>
+</svg>
