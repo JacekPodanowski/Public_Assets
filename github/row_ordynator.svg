@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img" aria-label="Ordynator: plans run by agent swarms">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 40" width="900" height="40" role="img" aria-label="Ordynator: parallel Claude Code agents">
   <title>Ordynator</title>
   <defs><style>.n{font:italic 700 23px Georgia,'Times New Roman',serif;letter-spacing:.4px}.d{font:400 15px Consolas,'Courier New',monospace;fill:#a49abb}</style></defs>
   <text class="n" x="373" y="27" text-anchor="end" fill="#00e5ff" opacity=".55">Ordynator<animateTransform attributeName="transform" type="translate" values="-1 0;-3 0;0 0;-2 0;-1 0" dur="5s" begin="-3.9s" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/></text>
@@ -7,5 +7,5 @@
   <rect x="389" y="15" width="3" height="14" fill="#b86bff">
     <animate attributeName="opacity" values=".35;1;.35" dur="3s" begin="-3.9s" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/>
   </rect>
-  <text class="d" x="407" y="26">plans run by agent swarms</text>
+  <text class="d" x="407" y="26">parallel Claude Code agents</text>
 </svg>
